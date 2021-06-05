@@ -1,1 +1,0 @@
-![Register Page]((https://user-images.githubusercontent.com/48235386/120897797-89b02e80-c645-11eb-805d-d5019088b1a9.jpeg)
